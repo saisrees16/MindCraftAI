@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Link, useNavigate } from 'react-router-dom';
 import Home from './HomePage';
+import Features from './Features';
 import Navbar from './Navbar';
 const ThemeContext = React.createContext();
 export default function App() {
@@ -43,6 +44,7 @@ export default function App() {
                     <Navbar theme={theme} toggleTheme={toggleTheme} />
                     <Routes>
                         <Route path="/" element={<Home theme={theme} />} />
+                        <Route path="/features" element={<Features theme={theme} />} />
                     </Routes>
                 </div>
             </Router>
